@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugo - Livraison d’épicerie</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header { background:#1c8adb; color:#fff; padding:20px; text-align:center; }
+    section { padding:40px; text-align:center; }
+    footer { background:#333; color:#fff; padding:20px; text-align:center; }
+    .btn { background:#1c8adb; color:#fff; padding:10px 20px; text-decoration:none; border-radius:5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tugo</h1>
+    <p>Livraison d’épicerie rapide et locale</p>
+  </header>
+
+  <section>
+    <h2>Commandez vos courses en ligne</h2>
+    <p>Partenariat avec vos commerces locaux dans Rosemont, Mont-Royal et Petite Patrie.</p>
+    <a href="#" class="btn">Commencer</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Tugo - Tous droits réservés</p>
+  </footer>
+</body>
+</html>
